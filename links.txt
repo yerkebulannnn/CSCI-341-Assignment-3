@@ -1,0 +1,3 @@
+Video: <Google Drive link>
+Application: <deployed URL>
+Demo credentials: none required
