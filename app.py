@@ -9,7 +9,11 @@ from rules import (RuleError, check_self_review, check_authors_not_reviewers, ch
 app = Flask(__name__)
 app.secret_key = os.environ.get("SECRET_KEY", "dev-secret")
 URL = os.environ.get("DATABASE_URL", "postgresql+psycopg2://postgres:postgres@localhost:5432/confdb")
-URL = URL.replace("postgres://", "postgresql+psycopg2://", 1) if URL.startswith("postgres://") else URL
+
+if URL.startswith("postgres://"):
+    URL = URL.replace("postgres://", "postgresql+psycopg2://", 1)
+elif URL.startswith("postgresql://"):
+    URL = URL.replace("postgresql://", "postgresql+psycopg2://", 1)
 engine = create_engine(URL, pool_pre_ping=True)
 
 BASE = """<!doctype html><meta charset=utf-8><title>Conference DB</title>
