@@ -1,3 +1,4 @@
-Video: <Google Drive link>
-Application: <deployed URL>
+Video: https://drive.google.com/drive/u/0/folders/1um0RoSVJn2qz763oaX1ty6Sw6XTlSWwM
+Application: https://csci-341-assignment-3-589f.onrender.com
+GitHub repository: https://github.com/yerkebulannnn/CSCI-341-Assignment-3
 Demo credentials: none required
